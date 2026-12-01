@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/платформа-QNX%20·%20Kanzi-161b22?style=flat-square" alt="QNX · Kanzi">
   <img src="https://img.shields.io/badge/приборка-SX11A3%20цветная-388bfd?style=flat-square" alt="SX11A3">
   <img src="https://img.shields.io/badge/язык-Русский-3ddc84?style=flat-square" alt="Русский">
-  <img src="https://img.shields.io/badge/релиз-готовится-9e6a03?style=flat-square" alt="Релиз готовится">
+  <img src="https://img.shields.io/badge/релиз-v2.05.2-388bfd?style=flat-square" alt="Релиз v2.05.2">
 </div>
 
 ## ✨ Возможности
@@ -21,7 +21,7 @@
 | **Темы и фоны** | Набор тем день/ночь, праздничные фоны и Passion — переключение как на видео ниже |
 | **Навигация** | Маршруты и карта прямо на приборке |
 | **Сервисный экран** | Топливо, температура ОЖ, напряжение АКБ, пробег до ТО |
-| **Приложение-компаньон** | [Uranus](https://github.com/ssharkexe/uranus) — управление темами и функциями приборки |
+| **Приложения-компаньоны** | [Uranus](https://github.com/ssharkexe/uranus) и **Uranus Themes** — управление темами и функциями приборки |
 
 ## 🎬 Демо
 
@@ -38,7 +38,7 @@
 ## 🚗 Совместимость
 
 - Цветные приборные панели **SX11A3**
-- Приложение-компаньон [**Uranus**](https://github.com/ssharkexe/uranus) работает при наличии **root-прав на головном устройстве**; желательно (но не обязательно) наличие прошивки **Community**
+- Приложения-компаньоны [**Uranus**](https://github.com/ssharkexe/uranus) и **Uranus Themes** (APK — в разделе [Releases](https://github.com/ssharkexe/uranus-dim-os/releases)) работают при наличии **root-прав на головном устройстве**; желательно (но не обязательно) наличие прошивки **Community**
 
 ## 📥 Установка
 
