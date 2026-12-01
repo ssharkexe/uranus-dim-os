@@ -42,7 +42,10 @@
 
 ## 📥 Установка
 
-Пакеты прошивки будут опубликованы в разделе [Releases](https://github.com/ssharkexe/uranus-dim-os/releases). Установка — штатным USB-обновлением приборки.
+Готовые пакеты — в разделе [Releases](https://github.com/ssharkexe/uranus-dim-os/releases) (v2.05.2):
+
+1. `app.sv` — в корень флешки FAT32 → штатное USB-обновление приборки
+2. `UranusThemes-1.2.4.apk` — установка на головное устройство
 
 ## 🔗 Связанные проекты
 
