@@ -1,0 +1,71 @@
+<div align="center">
+  <img src="assets/service.jpg" width="720" alt="Uranus DIM OS — приборка SX11A3">
+</div>
+
+# Uranus DIM OS — прошивка приборки Geely Coolray SX11A3
+
+**Uranus DIM OS** — модифицированная прошивка **цветной приборной панели (DIM)** Geely Coolray SX11A3: русский язык интерфейса, темы фонов день/ночь с праздничными и Passion, сервисный экран и навигация на приборке.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/платформа-QNX%20·%20Kanzi-161b22?style=flat-square" alt="QNX · Kanzi">
+  <img src="https://img.shields.io/badge/приборка-SX11A3%20цветная-388bfd?style=flat-square" alt="SX11A3">
+  <img src="https://img.shields.io/badge/язык-Русский-3ddc84?style=flat-square" alt="Русский">
+  <img src="https://img.shields.io/badge/релиз-готовится-9e6a03?style=flat-square" alt="Релиз готовится">
+</div>
+
+## ✨ Возможности
+
+| Раздел | Функция |
+|--------|---------|
+| **Русский язык** | Полный перевод интерфейса приборки |
+| **Темы и фоны** | Набор тем день/ночь, праздничные фоны и Passion — переключение как на видео ниже |
+| **Навигация** | Маршруты и карта прямо на приборке |
+| **Сервисный экран** | Топливо, температура ОЖ, напряжение АКБ, пробег до ТО |
+| **Приложение-компаньон** | [Uranus](https://github.com/ssharkexe/uranus) — управление темами и функциями приборки |
+
+## 🎬 Демо
+
+| | |
+|--------|---------|
+| ![Русский интерфейс](assets/demo-1.gif) Русский интерфейс | ![Темы фонов и Passion](assets/demo-2.gif) Смена тем фонов и Passion |
+
+## 📸 Скриншоты
+
+| | |
+|--------|---------|
+| ![Корректные пропорции навигации](assets/nav.jpg) Корректные пропорции навигации | ![Сервисный экран](assets/service.jpg) Бак, ОЖ, АКБ, пробег до ТО |
+
+## 🚗 Совместимость
+
+- Цветные приборные панели **SX11A3**
+- Приложение-компаньон [**Uranus**](https://github.com/ssharkexe/uranus) работает при наличии **root-прав на головном устройстве**; желательно (но не обязательно) наличие прошивки **Community**
+
+## 📥 Установка
+
+Пакеты прошивки будут опубликованы в разделе [Releases](https://github.com/ssharkexe/uranus-dim-os/releases). Установка — штатным USB-обновлением приборки.
+
+## 🔗 Связанные проекты
+
+- [Uranus](https://github.com/ssharkexe/uranus) — приложение-компаньон для головного устройства
+- [Uranus .SV packer](https://github.com/ssharkexe/uranus-sv-packer) — сборка и разборка пакетов `*.sv`
+
+## 💖 Автор и поддержка
+
+**by sharkexe** — [github.com/ssharkexe](https://github.com/ssharkexe)
+
+Если проект полезен — поддержите разработку:
+
+| Способ | Реквизит |
+|--------|----------|
+| CloudTips | [pay.cloudtips.ru/p/314c11cd](https://pay.cloudtips.ru/p/314c11cd) |
+| USDT (TRC20) | `TXgD7ioVxnsvuQPwAo6LHVjCUQxM9exmjS` |
+| USDT (ERC20) | `0x2CB9aF560B9F5785BF6B1712D63A103B44e7417B` |
+
+## 💞 Благодарности
+
+- **Мансур** — доработка графических ресурсов и тестирование
+- **kkriegg** — помощь в тестировании и восстановлении
+
+---
+
+© 2026 sharkexe. Все права защищены.
