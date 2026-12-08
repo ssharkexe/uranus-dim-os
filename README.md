@@ -1,5 +1,7 @@
 <div align="center">
   <img src="assets/service.jpg" width="720" alt="Uranus DIM OS — приборка SX11A3">
+  <br>
+  <img src="assets/Passion.png" width="720" alt="Тема Passion">
 </div>
 
 # Uranus DIM OS — прошивка приборки Geely Coolray SX11A3
